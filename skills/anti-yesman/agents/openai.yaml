@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-Yesman"
+  short_description: "Candid senior-engineer second opinion"
+  default_prompt: "Use $anti-yesman to give me a candid senior-engineer second opinion on this decision."
